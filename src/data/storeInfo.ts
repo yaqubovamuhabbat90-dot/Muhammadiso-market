@@ -1,0 +1,82 @@
+import { CameraFeed, StoreInfo } from '../types';
+
+export const STORE_INFO: StoreInfo = {
+  name: "Muhammadiso Market",
+  director: "ABDUQODIROV MUHAMMADISO",
+  phone: "+998 90 771 12 01",
+  displayPhone: "90 771 12 01",
+  freeDelivery: true,
+  workingHours: "07:00 dan 23:00 gacha (Har kuni dam olishsiz)",
+  address: "Toshkent shahri / Viloyati, Markaziy Do'konlar Majmuasi, 12-bino",
+  landmark: "Katta yo'l yoqasida, Muhammadiso Market belgisi",
+  parkingSpots: 45,
+  parkingAvailable: true,
+  features: [
+    "Mutlaqo BEPUL yetkazib berish (30-45 daqiqa)",
+    "Keng va bepul avtoturargoh (Mashinada bemalol keling)",
+    "Jonli kuzatuv kameralari (Do'kon va zallarni kuzatish)",
+    "Har kuni tongda so'yilgan Halol go'sht va tabiiy sut",
+    "Boshliq Abduqodirov Muhammadiso shaxsiy sifat kafolati",
+    "Do'konchi bilan jonli muloqot va maslahat olish",
+  ],
+};
+
+export const STORE_CAMERAS: CameraFeed[] = [
+  {
+    id: 'cam-1',
+    name: "Go'sht va Sut Bo'limi",
+    zone: "1-Zal: Yangi Mahsulotlar Rastasi",
+    status: 'ONLINE',
+    fps: 30,
+    viewers: 24,
+    image: 'https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=800&q=80',
+    description: "Yangi so'yilgan go'shtlar, sut, qaymoq va qatiq rastalari. Xaridorlar uchun sanitariya va tozalik nazorati.",
+    updatedAt: "Hozir jonli",
+    quality: '1080p HD',
+  },
+  {
+    id: 'cam-2',
+    name: "Asosiy Supermarket Zali",
+    zone: "2-Zal: Oziq-ovqat va Baqqollik",
+    status: 'ONLINE',
+    fps: 30,
+    viewers: 18,
+    image: 'https://images.unsplash.com/photo-1578916171728-46686eac8d58?auto=format&fit=crop&w=800&q=80',
+    description: "Meva-sabzavotlar, qandolat, yog', un va barcha oziq-ovqat qatorlari.",
+    updatedAt: "Hozir jonli",
+    quality: '1080p HD',
+  },
+  {
+    id: 'cam-3',
+    name: "Kassa va Asosiy Kirish",
+    zone: "Kirish va Chiqish Maydoni",
+    status: 'ONLINE',
+    fps: 30,
+    viewers: 31,
+    image: 'https://images.unsplash.com/photo-1534723452862-4c874018d66d?auto=format&fit=crop&w=800&q=80',
+    description: "Kassalar holati va navbatlar. Hozir 3 ta kassa mijozlarga xizmat ko'rsatmoqda.",
+    updatedAt: "Hozir jonli",
+    quality: '4K UHD',
+  },
+  {
+    id: 'cam-4',
+    name: "Avtoturargoh va Mashinalar Joyi",
+    zone: "Tashqi Bepul Parking Zonasi",
+    status: 'ONLINE',
+    fps: 30,
+    viewers: 42,
+    image: 'https://images.unsplash.com/photo-1590674899484-d5640e854abe?auto=format&fit=crop&w=800&q=80',
+    description: "45 ta bepul mashina qo'yish joyi. Qo'riqlanadigan hudud, hozir 28 ta bo'sh joy mavjud.",
+    updatedAt: "Hozir jonli",
+    quality: '1080p HD',
+  },
+];
+
+export const QUICK_STOREKEEPER_QUESTIONS = [
+  { text: "🥛 Bugun sut va qaymoq yangimi?", category: "sut" },
+  { text: "🥩 Lahm mol go'shti narxi qancha va qanday qismlar bor?", category: "gosht" },
+  { text: "🚚 Yetkazib berish bepulmi va qancha vaqtda olib kelasiz?", category: "delivery" },
+  { text: "🚗 Do'konga mashinada borsak, bepul parking bormi?", category: "parking" },
+  { text: "📞 +998 90 771 12 01 ga qanday bog'lansam bo'ladi?", category: "phone" },
+  { text: "👨‍💼 Boshliq Abduqodirov Muhammadiso kafolati qanday?", category: "owner" },
+];

@@ -1,0 +1,6 @@
+{
+  "name": "Muhammadiso Market - Onlayn Do'kon",
+  "description": "Abduqodirov Muhammadiso boshchiligidagi supermarket: Yangi sut, go'sht, barcha oziq-ovqat mahsulotlari, bepul yetkazib berish, bepul avtoturargoh va jonli kameralar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
